@@ -12,13 +12,116 @@
 <article>
 <div>
   <form id="myform" action="">
-    <!-- TODO TODO TODO -->
 
-    <!-- List of Countries -->
-    <select id="loc" name="country1">
+  <fieldset>
+    <legend>Personal Information</legend>
+
+    <label for="title">Title (optional)</label><br>
+    <select id="title" name="title">
+      <option value="">-- Select --</option>
+      <option value="Mr">Mr</option>
+      <option value="Mrs">Mrs</option>
+      <option value="Ms">Ms</option>
+      <option value="Dr">Dr</option>
     </select>
+    <br><br>
 
-  </form>
+    <label for="firstName">First Name *</label><br>
+    <input type="text" id="firstName" name="firstName" required>
+    <br><br>
+
+    <label for="lastName">Last Name *</label><br>
+    <input type="text" id="lastName" name="lastName" required>
+    <br><br>
+
+    <label for="email">Email *</label><br>
+    <input type="email" id="email" name="email" placeholder="username@domain.xxx" required>
+  </fieldset>
+
+  <br>
+
+  <fieldset>
+    <legend>Address</legend>
+
+    <label for="street">Street *</label><br>
+    <input type="text" id="street" name="street" required>
+    <br><br>
+
+    <label for="city">City *</label><br>
+    <input type="text" id="city" name="city" required>
+    <br><br>
+
+    <label for="postal">Postal code *</label><br>
+    <input
+      type="text"
+      id="postal"
+      name="postal"
+      placeholder="1234-567"
+      pattern="^\d{4}-\d{3}$"
+      required
+    >
+    <br><br>
+
+    <label for="loc">Country </label><br>
+    <!-- Filled dynamically by loadloc.js -->
+    <select id="loc" name="country1" required></select>
+  </fieldset>
+
+  <br>
+
+  <fieldset>
+    <legend>Payment Details</legend>
+
+    <p>Credit Card Type </p>
+
+    <label>
+      <input type="radio" name="cardType" value="Visa" required>
+      Visa
+    </label><br>
+
+    <label>
+      <input type="radio" name="cardType" value="Mastercard">
+      Mastercard
+    </label><br>
+
+    <label>
+      <input type="radio" name="cardType" value="SAS">
+      SAS
+    </label>
+    <br><br>
+
+    <label for="cardNumber">Card Number *</label><br>
+    <input
+      type="text"
+      id="cardNumber"
+      name="cardNumber"
+      placeholder="13 to 19 digits"
+      pattern="^\d{13,19}$"
+      required
+    >
+    <br><br>
+
+    <label for="expiry">Expiry Date *</label><br>
+    <input type="month" id="expiry" name="expiry" required>
+  </fieldset>
+
+  <br>
+
+  <fieldset>
+    <legend>Terms and Conditions</legend>
+
+    <label>
+      <input type="checkbox" id="terms" name="terms" required>
+      I agree to the terms and conditions 
+    </label>
+  </fieldset>
+
+  <br>
+
+  <input type="submit" value="Submit my details">
+
+</form>
+
 </div>
 </article>
 <footer>pedromoreira 2024</footer>
